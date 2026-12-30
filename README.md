@@ -1,6 +1,17 @@
-# skills
+<div align="center">
+
+# 🧩 skills
 
 > Dibuat oleh ./MR . E
+
+![Skills](https://img.shields.io/badge/AI%20Skills-30-7c3aed?style=flat-square)
+![License](https://img.shields.io/github/license/edoromadon/skills?style=flat-square&color=7c3aed)
+![Stars](https://img.shields.io/github/stars/edoromadon/skills?style=flat-square&color=7c3aed)
+![Last Commit](https://img.shields.io/github/last-commit/edoromadon/skills?style=flat-square&color=7c3aed)
+
+**30 skill AI agent untuk kreator Indonesia** — video, Reel, riset, dan otomasi agent.
+
+</div>
 
 Kumpulan 30 skill AI agent oleh **./MR . E** ([@edoromadon](https://github.com/edoromadon)), dalam format `SKILL.md` yang bisa dipakai Muse dan agent lain yang mendukung Agent Skills.
 
